@@ -3,50 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="陳煜翔的西部風格個人介紹頁">
-  <title>陳煜翔｜THE WILD WEST</title>
+  <meta name="description" content="陳煜翔的復古西部個人介紹頁">
+  <title>陳煜翔｜WANTED IN THE OLD WEST</title>
   <style>
     *{box-sizing:border-box}
-    :root{--ink:#2d2118;--paper:#ead8b5;--paper2:#f4e8cf;--rust:#a34225;--gold:#bd8b3d;--muted:#715b43}
+    :root{--ink:#302116;--paper:#dfc99d;--paper-light:#ead9b5;--rust:#873b24;--gold:#a77b3d;--muted:#70563b}
     html{scroll-behavior:smooth}
-    body{margin:0;color:var(--ink);background-color:#b99a6b;background-image:radial-gradient(ellipse at center,#d8bd8c 0,#9a794e 100%);font-family:Georgia,"Noto Serif TC",serif;line-height:1.75}
-    .page{width:min(1000px,calc(100% - 32px));margin:28px auto;background:var(--paper);border:8px double var(--ink);outline:2px solid var(--gold);outline-offset:5px;box-shadow:0 18px 55px #35231366;position:relative}
-    .inner{padding:clamp(22px,6vw,64px)}
-    header{display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:15px}
-    .brand{font-weight:bold;letter-spacing:.18em;font-size:12px}
-    nav{display:flex;gap:18px;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+    body{margin:0;color:var(--ink);background:#59402a;background-image:repeating-linear-gradient(3deg,#4a3423 0,#4a3423 2px,#62482f 3px,#62482f 7px,#513a27 9px);font-family:Georgia,"Noto Serif TC",serif;line-height:1.8}
+    .page{width:min(940px,calc(100% - 30px));margin:34px auto;background-color:var(--paper);background-image:radial-gradient(ellipse at 15% 12%,#fff4d055 0,transparent 35%),radial-gradient(ellipse at 85% 78%,#9d6e3822 0,transparent 40%),repeating-linear-gradient(0deg,#79552b08 0,#79552b08 1px,transparent 1px,transparent 5px);border:12px solid #302116;outline:3px solid #b18a4b;outline-offset:5px;box-shadow:0 18px 55px #160d08aa;position:relative}
+    .page:before,.page:after{content:"✦  ✦  ✦";position:absolute;left:0;right:0;text-align:center;color:var(--gold);font-size:18px;letter-spacing:1em;pointer-events:none}
+    .page:before{top:8px}.page:after{bottom:8px}
+    .inner{padding:clamp(25px,6vw,62px)}
+    header{display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:3px double var(--ink);padding:8px 0 17px}
+    .brand{font-weight:bold;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+    nav{display:flex;gap:18px;font-size:12px;letter-spacing:.12em}
     a{color:inherit;text-decoration:none}a:hover{color:var(--rust)}
-    .hero{text-align:center;padding:clamp(58px,10vw,110px) 0 75px;position:relative}
-    .overline{font-size:12px;letter-spacing:.3em;font-weight:bold;color:var(--rust)}
-    h1{font-size:clamp(54px,12vw,112px);line-height:1.1;margin:18px 0 12px;text-shadow:2px 2px 0 #bd8b3d;letter-spacing:.06em}
+    .hero{text-align:center;padding:clamp(55px,9vw,94px) 0 70px;position:relative}
+    .hero:before{content:"★  ★  ★";display:block;color:var(--rust);letter-spacing:.8em;font-size:15px;margin-bottom:18px}
+    .overline{font-size:13px;letter-spacing:.34em;font-weight:bold;color:var(--rust)}
+    h1{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(58px,13vw,116px);line-height:1.1;margin:16px 0;color:#291b12;text-shadow:2px 2px 0 #b28b4e;letter-spacing:.12em}
     .subtitle{font-style:italic;color:var(--muted);font-size:17px}
-    .stamp{display:inline-block;margin-top:26px;padding:8px 18px;border:2px solid var(--rust);color:var(--rust);font-weight:bold;letter-spacing:.18em;transform:rotate(-4deg)}
-    section{padding:38px 0;border-top:1px dashed #8e714b}
-    .section-title{display:flex;align-items:center;gap:14px;margin-bottom:18px}
-    .num{color:var(--rust);font-weight:bold;font-size:13px;letter-spacing:.14em}
-    h2{font-size:clamp(25px,5vw,38px);margin:0;letter-spacing:.05em}
-    .about{max-width:720px;color:#574330;font-size:17px}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .card{padding:22px 18px;min-height:190px;background:var(--paper2);border:1px solid #b99a6b;box-shadow:3px 4px 0 #9c784c;display:flex;flex-direction:column;justify-content:space-between}
-    .icon{font-size:34px}.card h3{font-size:21px;margin:12px 0 4px}.card p{font-size:13px;color:var(--muted);margin:0}
-    .skill{display:inline-block;background:var(--ink);color:var(--paper2);padding:12px 22px;border:3px double var(--gold);font-size:clamp(25px,5vw,42px);font-weight:bold;letter-spacing:.1em}
-    .motto{text-align:center;color:var(--rust);font-size:clamp(25px,5vw,42px);font-weight:bold;letter-spacing:.1em;line-height:1.35}
-    footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:18px;color:var(--muted);font-size:11px;letter-spacing:.08em}
-    @media(max-width:680px){.page{margin:14px auto}.cards{grid-template-columns:1fr}.card{min-height:140px}header{align-items:flex-start;flex-direction:column}nav{flex-wrap:wrap}.hero{padding:55px 0}.inner{padding:22px}}
+    .stamp{display:inline-block;margin-top:28px;padding:7px 24px;border:3px double var(--rust);color:var(--rust);font-weight:bold;letter-spacing:.24em;transform:rotate(-3deg);font-size:14px}
+    .hero:after{content:"EST. 1885  •  THE FRONTIER";display:block;margin:36px auto 0;color:#8a6940;font-size:10px;letter-spacing:.32em}
+    section{padding:34px 0;border-top:1px solid #927348;position:relative}
+    section:before{content:"❧";position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 12px;color:var(--rust);font-size:20px}
+    .section-title{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+    .num{color:var(--rust);font-weight:bold;font-size:12px;letter-spacing:.15em}
+    h2{font-size:clamp(24px,5vw,35px);margin:0;letter-spacing:.08em}
+    .about{max-width:720px;color:#503b29;font-size:17px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{padding:20px 17px;min-height:190px;background:#d4bb8c;border:3px double #8e6b3c;box-shadow:4px 5px 0 #8b6a42;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+    .card:after{content:"✦";position:absolute;right:10px;top:5px;color:#9a7544}
+    .icon{font-size:32px;filter:sepia(.45)}
+    .card h3{font-size:20px;margin:12px 0 4px}.card p{font-size:13px;color:var(--muted);margin:0}
+    .skill{display:inline-block;background:#342319;color:#e5d0a6;padding:11px 23px;border:4px double #b58a4a;font-size:clamp(24px,5vw,40px);font-weight:bold;letter-spacing:.12em;box-shadow:3px 4px 0 #8b6a42}
+    .motto{text-align:center;color:var(--rust);font-size:clamp(22px,4.5vw,37px);font-weight:bold;letter-spacing:.12em;line-height:1.5;text-shadow:1px 1px #e9d9b5}
+    footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:3px double var(--ink);padding-top:16px;color:var(--muted);font-size:10px;letter-spacing:.12em}
+    @media(max-width:680px){.page{margin:20px auto;border-width:8px}.cards{grid-template-columns:1fr}.card{min-height:135px}header{align-items:flex-start;flex-direction:column}nav{flex-wrap:wrap}.hero{padding:48px 0}.inner{padding:22px}.brand{font-size:11px}}
   </style>
 </head>
 <body>
   <main class="page">
     <div class="inner">
       <header>
-        <div class="brand">✦ THE WILD WEST ✦</div>
+        <div class="brand">✦ The Old West Gazette ✦</div>
         <nav><a href="#about">關於我</a><a href="#interests">興趣</a><a href="#skill">專長</a></nav>
       </header>
       <div class="hero">
-        <div class="overline">WANTED · A LIFE WITH PASSION</div>
+        <div class="overline">WANTED · A MAN WITH MANY INTERESTS</div>
         <h1>陳煜翔</h1>
-        <div class="subtitle">踏上自己的路，活出自己的故事。</div>
-        <div class="stamp">WESTERN SOUL</div>
+        <div class="subtitle">走自己的荒野路，寫自己的傳奇。</div>
+        <div class="stamp">A TRUE WESTERN SOUL</div>
       </div>
       <section id="about">
         <div class="section-title"><span class="num">01 /</span><h2>關於這位牛仔</h2></div>
