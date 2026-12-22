@@ -3,76 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="陳煜翔的個人介紹頁">
-  <title>陳煜翔｜野性登場</title>
+  <meta name="description" content="陳煜翔的西部風格個人介紹頁">
+  <title>陳煜翔｜THE WILD WEST</title>
   <style>
     *{box-sizing:border-box}
-    :root{--black:#101010;--paper:#eee9df;--red:#ff3b20;--acid:#d7ff35}
+    :root{--ink:#2d2118;--paper:#ead8b5;--paper2:#f4e8cf;--rust:#a34225;--gold:#bd8b3d;--muted:#715b43}
     html{scroll-behavior:smooth}
-    body{margin:0;background:var(--black);color:var(--paper);font-family:Impact,"Arial Black",system-ui,"Noto Sans TC",sans-serif;line-height:1.65}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:repeating-linear-gradient( -12deg,transparent 0 5px,#fff 6px,transparent 7px 12px);mix-blend-mode:overlay}
-    .wrap{width:min(1050px,calc(100% - 42px));margin:auto;position:relative}
-    header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:2px solid var(--paper)}
-    .logo{font-size:14px;letter-spacing:.2em;color:var(--acid);font-weight:900}
-    nav{display:flex;gap:22px;font-size:12px;letter-spacing:.12em}
-    a{color:inherit;text-decoration:none}nav a:hover{color:var(--acid)}
-    .hero{min-height:76vh;display:flex;flex-direction:column;justify-content:center;padding:70px 0 90px;position:relative}
-    .tag{display:inline-block;align-self:flex-start;background:var(--red);color:white;padding:5px 12px;font-size:12px;letter-spacing:.16em;transform:rotate(-2deg)}
-    h1{font-size:clamp(72px,16vw,180px);line-height:.9;letter-spacing:-.07em;margin:28px 0 20px;text-transform:uppercase;text-shadow:7px 7px 0 var(--red)}
-    .hero p{max-width:570px;font-family:system-ui,"Noto Sans TC",sans-serif;color:#c5c0b7;font-size:17px}
-    .slash{color:var(--acid)}
-    section{padding:55px 0;border-top:2px solid #49443d}
-    .heading{display:flex;align-items:center;gap:14px;margin-bottom:28px}
-    .number{color:var(--red);font-size:14px;letter-spacing:.1em}
-    h2{font-size:clamp(30px,6vw,54px);line-height:1.1;margin:0;letter-spacing:-.03em}
-    .about{max-width:720px;font-family:system-ui,"Noto Sans TC",sans-serif;font-size:18px;color:#c5c0b7}
-    .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .tile{min-height:210px;padding:22px;background:var(--paper);color:var(--black);display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-1deg)}
-    .tile:nth-child(2){background:var(--acid);transform:rotate(1.5deg)}
-    .tile:nth-child(3){background:var(--red);color:white;transform:rotate(-.5deg)}
-    .tile .symbol{font-size:40px;line-height:1}
-    .tile h3{font-size:25px;margin:0}
-    .tile p{font-family:system-ui,"Noto Sans TC",sans-serif;font-size:13px;margin:4px 0 0;line-height:1.5}
-    .skill{display:inline-block;font-size:clamp(36px,8vw,76px);font-weight:900;line-height:1.1;color:var(--acid);border:3px solid var(--acid);padding:12px 24px;transform:rotate(-2deg);box-shadow:8px 8px 0 var(--red)}
-    .endline{font-size:clamp(28px,6vw,58px);line-height:1.2;color:var(--red);font-weight:900}
-    footer{padding:30px 0 45px;border-top:2px solid #49443d;color:#89847b;font:12px system-ui,"Noto Sans TC",sans-serif;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:700px){.tiles{grid-template-columns:1fr}.tile{min-height:160px;transform:none!important}nav{gap:10px;font-size:10px}.hero{min-height:65vh}h1{text-shadow:4px 4px 0 var(--red)}}
+    body{margin:0;color:var(--ink);background-color:#b99a6b;background-image:radial-gradient(ellipse at center,#d8bd8c 0,#9a794e 100%);font-family:Georgia,"Noto Serif TC",serif;line-height:1.75}
+    .page{width:min(1000px,calc(100% - 32px));margin:28px auto;background:var(--paper);border:8px double var(--ink);outline:2px solid var(--gold);outline-offset:5px;box-shadow:0 18px 55px #35231366;position:relative}
+    .inner{padding:clamp(22px,6vw,64px)}
+    header{display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:15px}
+    .brand{font-weight:bold;letter-spacing:.18em;font-size:12px}
+    nav{display:flex;gap:18px;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--rust)}
+    .hero{text-align:center;padding:clamp(58px,10vw,110px) 0 75px;position:relative}
+    .overline{font-size:12px;letter-spacing:.3em;font-weight:bold;color:var(--rust)}
+    h1{font-size:clamp(54px,12vw,112px);line-height:1.1;margin:18px 0 12px;text-shadow:2px 2px 0 #bd8b3d;letter-spacing:.06em}
+    .subtitle{font-style:italic;color:var(--muted);font-size:17px}
+    .stamp{display:inline-block;margin-top:26px;padding:8px 18px;border:2px solid var(--rust);color:var(--rust);font-weight:bold;letter-spacing:.18em;transform:rotate(-4deg)}
+    section{padding:38px 0;border-top:1px dashed #8e714b}
+    .section-title{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+    .num{color:var(--rust);font-weight:bold;font-size:13px;letter-spacing:.14em}
+    h2{font-size:clamp(25px,5vw,38px);margin:0;letter-spacing:.05em}
+    .about{max-width:720px;color:#574330;font-size:17px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{padding:22px 18px;min-height:190px;background:var(--paper2);border:1px solid #b99a6b;box-shadow:3px 4px 0 #9c784c;display:flex;flex-direction:column;justify-content:space-between}
+    .icon{font-size:34px}.card h3{font-size:21px;margin:12px 0 4px}.card p{font-size:13px;color:var(--muted);margin:0}
+    .skill{display:inline-block;background:var(--ink);color:var(--paper2);padding:12px 22px;border:3px double var(--gold);font-size:clamp(25px,5vw,42px);font-weight:bold;letter-spacing:.1em}
+    .motto{text-align:center;color:var(--rust);font-size:clamp(25px,5vw,42px);font-weight:bold;letter-spacing:.1em;line-height:1.35}
+    footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:18px;color:var(--muted);font-size:11px;letter-spacing:.08em}
+    @media(max-width:680px){.page{margin:14px auto}.cards{grid-template-columns:1fr}.card{min-height:140px}header{align-items:flex-start;flex-direction:column}nav{flex-wrap:wrap}.hero{padding:55px 0}.inner{padding:22px}}
   </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="logo">NO RULES / JUST ME</div>
-    <nav><a href="#about">ABOUT</a><a href="#interests">INTERESTS</a><a href="#skill">SKILL</a></nav>
-  </header>
-  <main>
-    <div class="hero">
-      <span class="tag">PERSONAL PROFILE — 001</span>
-      <h1>陳煜翔<span class="slash">!</span></h1>
-      <p>不被日常框住，照自己的節奏前進。<br>遊戲、美劇、美食，還有電銲——這就是我的風格。</p>
-    </div>
-    <section id="about">
-      <div class="heading"><span class="number">01 /</span><h2>關於我</h2></div>
-      <p class="about">我是陳煜翔。喜歡有趣、有挑戰，也喜歡親手完成一件事。生活不用一成不變，保持熱情、勇於嘗試，走出自己的路。</p>
-    </section>
-    <section id="interests">
-      <div class="heading"><span class="number">02 /</span><h2>我的興趣</h2></div>
-      <div class="tiles">
-        <article class="tile"><div class="symbol">🎮</div><div><h3>打遊戲</h3><p>進入遊戲世界，挑戰下一關。</p></div></article>
-        <article class="tile"><div class="symbol">📺</div><div><h3>看美劇</h3><p>追劇情、看角色，享受每個反轉。</p></div></article>
-        <article class="tile"><div class="symbol">🍜</div><div><h3>吃美食</h3><p>尋找好味道，讓生活更有滋味。</p></div></article>
+  <main class="page">
+    <div class="inner">
+      <header>
+        <div class="brand">✦ THE WILD WEST ✦</div>
+        <nav><a href="#about">關於我</a><a href="#interests">興趣</a><a href="#skill">專長</a></nav>
+      </header>
+      <div class="hero">
+        <div class="overline">WANTED · A LIFE WITH PASSION</div>
+        <h1>陳煜翔</h1>
+        <div class="subtitle">踏上自己的路，活出自己的故事。</div>
+        <div class="stamp">WESTERN SOUL</div>
       </div>
-    </section>
-    <section id="skill">
-      <div class="heading"><span class="number">03 /</span><h2>我的專長</h2></div>
-      <div class="skill">電銲 / WELDING</div>
-    </section>
-    <section>
-      <p class="endline">STAY WILD.<br>STAY YOURSELF.</p>
-    </section>
+      <section id="about">
+        <div class="section-title"><span class="num">01 /</span><h2>關於這位牛仔</h2></div>
+        <p class="about">我是陳煜翔。喜歡探索新鮮事物，也享受生活裡各種不同的樂趣。無論是投入遊戲世界、追尋精彩劇情，還是尋找值得一試的美食，我都樂在其中。</p>
+      </section>
+      <section id="interests">
+        <div class="section-title"><span class="num">02 /</span><h2>我的休閒日常</h2></div>
+        <div class="cards">
+          <article class="card"><div class="icon">🎮</div><div><h3>打遊戲</h3><p>接下任務，挑戰未知的冒險。</p></div></article>
+          <article class="card"><div class="icon">📺</div><div><h3>看美劇</h3><p>追著故事走，享受每一次精彩轉折。</p></div></article>
+          <article class="card"><div class="icon">🍖</div><div><h3>吃美食</h3><p>尋找好滋味，補滿冒險能量。</p></div></article>
+        </div>
+      </section>
+      <section id="skill">
+        <div class="section-title"><span class="num">03 /</span><h2>拿手專長</h2></div>
+        <div class="skill">電銲 · WELDING</div>
+      </section>
+      <section><div class="motto">RIDE YOUR OWN TRAIL.<br>MAKE YOUR OWN STORY.</div></section>
+      <footer><span>© <span id="year"></span> 陳煜翔</span><span>NO SHORTCUTS · JUST THE JOURNEY</span></footer>
+    </div>
   </main>
-  <footer><span>© <span id="year"></span> 陳煜翔</span><span>BUILT WITH ATTITUDE.</span></footer>
-</div>
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>
