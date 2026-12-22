@@ -4,56 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="陳煜翔的個人介紹頁">
-  <title>陳煜翔｜個人介紹</title>
+  <title>陳煜翔｜野性登場</title>
   <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 72px 24px;
-      background: #f7f7f5;
-      color: #202020;
-      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
-      line-height: 1.8;
-    }
-    main { width: min(680px, 100%); margin: 0 auto; }
-    .eyebrow { color: #777; font-size: 13px; letter-spacing: .16em; }
-    h1 { margin: 12px 0 8px; font-size: clamp(40px, 8vw, 64px); line-height: 1.2; letter-spacing: .04em; }
-    .intro { color: #666; margin: 0 0 56px; }
-    section { padding: 28px 0; border-top: 1px solid #deded9; }
-    h2 { margin: 0 0 18px; font-size: 17px; font-weight: 600; }
-    ul { list-style: none; margin: 0; padding: 0; }
-    li { padding: 7px 0; color: #555; }
-    .skill { display: inline-block; padding: 7px 14px; border: 1px solid #d8d8d2; border-radius: 999px; color: #444; }
-    footer { margin-top: 48px; color: #999; font-size: 12px; }
+    *{box-sizing:border-box}
+    :root{--black:#101010;--paper:#eee9df;--red:#ff3b20;--acid:#d7ff35}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--black);color:var(--paper);font-family:Impact,"Arial Black",system-ui,"Noto Sans TC",sans-serif;line-height:1.65}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:repeating-linear-gradient( -12deg,transparent 0 5px,#fff 6px,transparent 7px 12px);mix-blend-mode:overlay}
+    .wrap{width:min(1050px,calc(100% - 42px));margin:auto;position:relative}
+    header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:2px solid var(--paper)}
+    .logo{font-size:14px;letter-spacing:.2em;color:var(--acid);font-weight:900}
+    nav{display:flex;gap:22px;font-size:12px;letter-spacing:.12em}
+    a{color:inherit;text-decoration:none}nav a:hover{color:var(--acid)}
+    .hero{min-height:76vh;display:flex;flex-direction:column;justify-content:center;padding:70px 0 90px;position:relative}
+    .tag{display:inline-block;align-self:flex-start;background:var(--red);color:white;padding:5px 12px;font-size:12px;letter-spacing:.16em;transform:rotate(-2deg)}
+    h1{font-size:clamp(72px,16vw,180px);line-height:.9;letter-spacing:-.07em;margin:28px 0 20px;text-transform:uppercase;text-shadow:7px 7px 0 var(--red)}
+    .hero p{max-width:570px;font-family:system-ui,"Noto Sans TC",sans-serif;color:#c5c0b7;font-size:17px}
+    .slash{color:var(--acid)}
+    section{padding:55px 0;border-top:2px solid #49443d}
+    .heading{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+    .number{color:var(--red);font-size:14px;letter-spacing:.1em}
+    h2{font-size:clamp(30px,6vw,54px);line-height:1.1;margin:0;letter-spacing:-.03em}
+    .about{max-width:720px;font-family:system-ui,"Noto Sans TC",sans-serif;font-size:18px;color:#c5c0b7}
+    .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .tile{min-height:210px;padding:22px;background:var(--paper);color:var(--black);display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-1deg)}
+    .tile:nth-child(2){background:var(--acid);transform:rotate(1.5deg)}
+    .tile:nth-child(3){background:var(--red);color:white;transform:rotate(-.5deg)}
+    .tile .symbol{font-size:40px;line-height:1}
+    .tile h3{font-size:25px;margin:0}
+    .tile p{font-family:system-ui,"Noto Sans TC",sans-serif;font-size:13px;margin:4px 0 0;line-height:1.5}
+    .skill{display:inline-block;font-size:clamp(36px,8vw,76px);font-weight:900;line-height:1.1;color:var(--acid);border:3px solid var(--acid);padding:12px 24px;transform:rotate(-2deg);box-shadow:8px 8px 0 var(--red)}
+    .endline{font-size:clamp(28px,6vw,58px);line-height:1.2;color:var(--red);font-weight:900}
+    footer{padding:30px 0 45px;border-top:2px solid #49443d;color:#89847b;font:12px system-ui,"Noto Sans TC",sans-serif;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:700px){.tiles{grid-template-columns:1fr}.tile{min-height:160px;transform:none!important}nav{gap:10px;font-size:10px}.hero{min-height:65vh}h1{text-shadow:4px 4px 0 var(--red)}}
   </style>
 </head>
 <body>
+<div class="wrap">
+  <header>
+    <div class="logo">NO RULES / JUST ME</div>
+    <nav><a href="#about">ABOUT</a><a href="#interests">INTERESTS</a><a href="#skill">SKILL</a></nav>
+  </header>
   <main>
-    <p class="eyebrow">PERSONAL PROFILE</p>
-    <h1>陳煜翔</h1>
-    <p class="intro">你好，歡迎來到我的個人介紹頁。</p>
-
-    <section>
-      <h2>關於我</h2>
-      <p>我是陳煜翔。這個頁面簡單介紹我的興趣與專長。</p>
+    <div class="hero">
+      <span class="tag">PERSONAL PROFILE — 001</span>
+      <h1>陳煜翔<span class="slash">!</span></h1>
+      <p>不被日常框住，照自己的節奏前進。<br>遊戲、美劇、美食，還有電銲——這就是我的風格。</p>
+    </div>
+    <section id="about">
+      <div class="heading"><span class="number">01 /</span><h2>關於我</h2></div>
+      <p class="about">我是陳煜翔。喜歡有趣、有挑戰，也喜歡親手完成一件事。生活不用一成不變，保持熱情、勇於嘗試，走出自己的路。</p>
     </section>
-
-    <section>
-      <h2>興趣</h2>
-      <ul>
-        <li>打遊戲</li>
-        <li>看美劇</li>
-        <li>吃美食</li>
-      </ul>
+    <section id="interests">
+      <div class="heading"><span class="number">02 /</span><h2>我的興趣</h2></div>
+      <div class="tiles">
+        <article class="tile"><div class="symbol">🎮</div><div><h3>打遊戲</h3><p>進入遊戲世界，挑戰下一關。</p></div></article>
+        <article class="tile"><div class="symbol">📺</div><div><h3>看美劇</h3><p>追劇情、看角色，享受每個反轉。</p></div></article>
+        <article class="tile"><div class="symbol">🍜</div><div><h3>吃美食</h3><p>尋找好味道，讓生活更有滋味。</p></div></article>
+      </div>
     </section>
-
-    <section>
-      <h2>專長</h2>
-      <span class="skill">電銲</span>
+    <section id="skill">
+      <div class="heading"><span class="number">03 /</span><h2>我的專長</h2></div>
+      <div class="skill">電銲 / WELDING</div>
     </section>
-
-    <footer>© <span id="year"></span> 陳煜翔</footer>
+    <section>
+      <p class="endline">STAY WILD.<br>STAY YOURSELF.</p>
+    </section>
   </main>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <footer><span>© <span id="year"></span> 陳煜翔</span><span>BUILT WITH ATTITUDE.</span></footer>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>
