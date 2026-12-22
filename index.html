@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="陳煜翔的個人介紹頁">
+  <title>陳煜翔｜個人介紹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 72px 24px;
+      background: #f7f7f5;
+      color: #202020;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
+      line-height: 1.8;
+    }
+    main { width: min(680px, 100%); margin: 0 auto; }
+    .eyebrow { color: #777; font-size: 13px; letter-spacing: .16em; }
+    h1 { margin: 12px 0 8px; font-size: clamp(40px, 8vw, 64px); line-height: 1.2; letter-spacing: .04em; }
+    .intro { color: #666; margin: 0 0 56px; }
+    section { padding: 28px 0; border-top: 1px solid #deded9; }
+    h2 { margin: 0 0 18px; font-size: 17px; font-weight: 600; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li { padding: 7px 0; color: #555; }
+    .skill { display: inline-block; padding: 7px 14px; border: 1px solid #d8d8d2; border-radius: 999px; color: #444; }
+    footer { margin-top: 48px; color: #999; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">PERSONAL PROFILE</p>
+    <h1>陳煜翔</h1>
+    <p class="intro">你好，歡迎來到我的個人介紹頁。</p>
+
+    <section>
+      <h2>關於我</h2>
+      <p>我是陳煜翔。這個頁面簡單介紹我的興趣與專長。</p>
+    </section>
+
+    <section>
+      <h2>興趣</h2>
+      <ul>
+        <li>打遊戲</li>
+        <li>看美劇</li>
+        <li>吃美食</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>專長</h2>
+      <span class="skill">電銲</span>
+    </section>
+
+    <footer>© <span id="year"></span> 陳煜翔</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
